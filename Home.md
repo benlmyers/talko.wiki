@@ -1,1 +1,1 @@
-Welcome to the talko wiki!
+🌮 For the full tutorial, refer to [this page](https://github.com/benlmyers/talko/wiki/Creating-Talko:-Your-First-Social-App).
