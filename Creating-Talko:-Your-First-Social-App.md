@@ -1,10 +1,4 @@
-*Ben Myers*
-
 *Written using Xcode 13.3.1 and iOS 15.4*
-
-My name is Ben and I've been coding in Swift for over four years. Today, we'll be building an app, from scratch, called **Talko** where users can chat to a public chatroom anonymously.
-
-This tutorial aims to follow the associated workshop "Creating a Social App with SwiftUI and EasyFirebase". If you get lost during the workshop, everything you need (code, links, etc) to continue is provided here!
 
 ## What you'll learn
 
@@ -537,7 +531,7 @@ For more tips on design guidelines, check out this [helpful tutorial by Apple](h
 
 ## Congrats, you're done!
 
-You've built a simple social app that anyone can open on their phone and contribute messages to! If you have the time, try to tackle a few related challenges:
+🎉 You've built a simple social app that anyone can open on their phone and contribute messages to! If you have the time, try to tackle a few related challenges:
 
 - Automatically refresh the list when the app opens, and when a new message is sent
 - Display the messages in random colors
